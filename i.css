@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.id-card {
+  width: 300px;
+  height: 400px;
+  background: #adefd1ff;
+  border: 2px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  overflow: hidden;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.id-header {
+  background-color:#00203fff;
+  color:white;
+  padding: 15px 0;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.id-photo {
+  margin: 15px auto;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #2d8cf0;
+  object-fit: cover;
+}
+
+.id-details {
+  padding: 10px 20px;
+  text-align: left;
+}
+
+.id-details p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+}
+
+input, button {
+  padding: 8px;
+  font-size: 16px;
+}
+
+input[type="file"] {
+  padding: 4px;
+}
+
+button {
+  background-color:#00203fff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color:#006cd1;
+}
+#nameInput{
+    background-color: #adefd1ff;
+    color: #00203fff;
+}
+#idInput{
+     background-color: #adefd1ff;
+      color:#00203fff ;
+}
+#courseInput{
+     background-color: #adefd1ff;
+      color:#00203fff ;
+}

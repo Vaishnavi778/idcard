@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ID Card Generator</title>
+  <link rel="stylesheet" href="i.css" />
+</head>
+<body>
+
+  <div class="id-card" id="idCard">
+    <div class="id-header">ID Card</div>
+    <img src="https://via.placeholder.com/100" alt="Photo" class="id-photo" id="photoPreview">
+    <div class="id-details">
+      <p><strong>Name:</strong> <span id="nameOutput">Your Name</span></p>
+      <p><strong>ID No:</strong> <span id="idOutput">123456</span></p>
+      <p><strong>Course:</strong> <span id="courseOutput">CSE</span></p>
+    </div>
+  </div>
+
+  <form id="idForm">
+    <input type="text" id="nameInput" placeholder="Enter Name" required />
+    <input type="text" id="idInput" placeholder="Enter ID Number" required />
+    <input type="text" id="courseInput" placeholder="Enter Course" required />
+    <input type="file" id="photoInput" accept="image/*" />
+    <button type="submit">Update ID Card</button>
+  </form>
+
+  <script src="i.js"></script>
+</body>
+</html>
